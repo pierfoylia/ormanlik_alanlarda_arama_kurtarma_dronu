@@ -1,3 +1,4 @@
+**-FOREST RANGER-**
 
 **Sık Ormanlık Alanlarda Arama-Kurtarma Drone'u**
 
@@ -5,24 +6,24 @@
 
 **Projenin Amacı**
 
-OrmanGözcü projesinin amacı, sık ormanlık alanlarda kaybolan veya mahsur kalan kişilerin bulunmasına yönelik teknolojik bir destek sistemi geliştirmektir.
+Forest Ranger projesinin amacı, sık ormanlık alanlarda kaybolan veya mahsur kalan kişilerin bulunmasına yönelik teknolojik bir destek sistemi geliştirmektir.
 
 Otonom uçuş, termal görüntüleme ve görüntü işleme teknolojilerinin bir araya getirilmesiyle arama-kurtarma çalışmalarına yardımcı olunması hedeflenmektedir.
 
 **Sınırlamalar ve Uyarı**
 
-Bu GitHub deposu bir ders projesi konseptini temsil etmektedir.
+"Bu GitHub deposu bir ders projesi konseptini temsil etmektedir.
 
 Sistem uçuşa hazır, sertifikalı veya gerçek arama-kurtarma operasyonlarında kullanımı onaylanmış bir ürün değildir.
 
-Gerçek operasyonlar için yetkili kurumların izinleri, eğitimli pilotlar, uygun güvenlik prosedürleri ve kapsamlı saha testleri gereklidir.
+Gerçek operasyonlar için yetkili kurumların izinleri, eğitimli pilotlar, uygun güvenlik prosedürleri ve kapsamlı saha testleri gereklidir."
 
 
 **B.1**
 
 **Proje Özeti**
 
-OrmanGözcü, kaybolan veya mahsur kalan kişilerin bulunmasına yardımcı olmak amacıyla geliştirilen bir arama-kurtarma drone konseptidir.
+Forest Ranger, kaybolan veya mahsur kalan kişilerin bulunmasına yardımcı olmak amacıyla geliştirilen bir arama-kurtarma drone konseptidir.
 
 RGB ve termal kameralar kullanarak ormanlık alanları tarar. Olası insan belirtilerini tespit ederek arama ekiplerine görüntü ve koordinat bilgisi iletir.
 
@@ -162,7 +163,8 @@ Drone'un hazırlık, kontrol, kalkış, tarama ve görev sonu süreçlerini gös
 Pixhawk, PX4, Raspberry Pi / Jetson, kameralar, sensörler ve yer istasyonu arasındaki bağlantıları gösteriyor.
 
 
-<img width="2766" height="1798" alt="mermaid-diagram" src="https://github.com/user-attachments/assets/3ba0cc78-8340-43df-bec0-3a73fd19ca56" />
+<img width="2006" height="1562" alt="mermaid-diagram-2" src="https://github.com/user-attachments/assets/3ddd1cbf-9143-4364-9c74-f5ec062b8852" />
+
 
 
 
